@@ -1,0 +1,13 @@
+# Runtime debug logs
+thumb_debug.csv
+debug_*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Model (büyük binary, elle indirilmeli)
+*.task
